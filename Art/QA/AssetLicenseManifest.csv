@@ -1,0 +1,9 @@
+category,path_or_scope,source_or_owner,status,required_evidence
+Runtime,Assets/Models/**,Mộc Studio or commissioned asset,CONFIRM_BEFORE_SALE,Owner or purchase record per asset
+Runtime,Assets/Surface/**,Poly Haven for named surfaces,CC0_FOR_NAMED_POLYHAVEN,Source URL and asset name in purchase ledger
+Runtime,Assets/Sound/**,ElevenLabs Sound Effects v2,CONFIRM_BEFORE_SALE,Account plan and generation license for each clip
+Runtime,Assets/Resources/Evening.wav,Mộc Studio generated from Art/Foley/evening.py,CONFIRM_BEFORE_SALE,Generation tool terms and authorship record
+Source,Art/**,Mộc Studio or source vendor,CONFIRM_BEFORE_SALE,Vendor invoice or project ownership record
+Engine,Unity 6000.6.10f1 and HDRP 17.6.0,Unity Technologies,NOTICE_REQUIRED,Applicable Unity distribution terms
+Tooling,Blender 5.3,Blender Foundation,NOTICE_REQUIRED,Blender license and no Blender binary in build
+Upscaler,NVIDIA DLSS integration,NVIDIA and Unity package,NOTICE_REQUIRED,Package and redistribution terms

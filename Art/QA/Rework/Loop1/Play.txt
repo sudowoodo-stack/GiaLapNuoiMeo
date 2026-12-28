@@ -1,0 +1,98 @@
+MUC round=15 case=full face=2 fingers=5+5 fish=11 fans=7 audio=18
+MUC GPU NVIDIA GeForce RTX 3060 DLSS=True native=1600 rendered=1068
+MUC TAA width=1600
+MUC room 12 Bật đèn trần
+MUC room 13 Bật đèn đầu giường
+MUC room 14 Bật đèn bàn
+MUC room 15 Mở rèm trái
+MUC room 16 Mở rèm phải
+MUC lift 5
+MUC lift 4
+MUC lift 3
+MUC lift 2
+MUC lift 1
+MUC outside=True id=22 VND=35000 minutes=425
+MUC outside=True id=23 VND=3000 minutes=430
+MUC outside=True id=24 VND=3000 minutes=435
+MUC outside=True id=25 VND=3000 minutes=447
+MUC lift 1
+MUC lift 2
+MUC lift 3
+MUC lift 4
+MUC lift 5
+MUC outside=False id=21 VND=3000 minutes=447
+MUC action=0 active=0 hand=False tool=False blink=0.0 sun=63.04 FOV=36.0
+MUC committed=0 day=1 morning=True flags=63488 clock=472
+MUC action=7 active=7 hand=True tool=False blink=0.0 sun=70.03751 FOV=53.0
+MUC committed=7 day=1 morning=True flags=63616 clock=487
+MUC action=8 active=8 hand=True tool=False blink=0.0 sun=73.5415 FOV=46.0
+MUC committed=8 day=1 morning=True flags=63872 clock=492
+MUC action=10 active=10 hand=True tool=True blink=0.0 sun=74.43825 FOV=54.0
+MUC committed=10 day=1 morning=True flags=64896 clock=497
+MUC lift 5
+MUC lift 4
+MUC lift 3
+MUC lift 2
+MUC lift 1
+MUC lift 1
+MUC lift 2
+MUC lift 3
+MUC lift 4
+MUC lift 5
+MUC committed=6 day=1 morning=False flags=64896 clock=1080
+MUC recall (0.09, 0.01, -1.17)
+MUC care effect=1 action=17 cleanup=True
+MUC care effect=2 action=18 cleanup=True
+MUC care bath+ball
+MUC action=0 active=0 hand=True tool=False blink=27.0 sun=36.18317 FOV=49.0
+MUC committed=0 day=1 morning=False flags=64896 clock=1116
+MUC action=1 active=1 hand=True tool=True blink=0.0 sun=30.456 FOV=54.0
+MUC committed=1 day=1 morning=False flags=64896 clock=1121
+MUC action=2 active=2 hand=True tool=True blink=0.0 sun=26.62508 FOV=54.0
+MUC committed=2 day=1 morning=False flags=64896 clock=1125
+MUC eat (-1.45, 0.00, -0.71) head=(-1.70, 0.19, -0.71)
+MUC drink (-1.45, 0.00, -1.01) head=(-1.70, 0.20, -1.01)
+MUC bowl camera (-0.64, 0.36, -0.95)
+MUC action=3 active=3 hand=True tool=True blink=0.0 sun=17.29935 FOV=54.0
+MUC committed=3 day=1 morning=False flags=64896 clock=1139
+MUC action=4 active=4 hand=True tool=False blink=0.0 sun=12.88715 FOV=54.0
+MUC committed=4 day=1 morning=False flags=64912 clock=1289
+MUC action=9 active=9 hand=True tool=False blink=0.0 sun=0 FOV=53.0
+MUC committed=9 day=1 morning=False flags=65424 clock=1324
+MUC committed=5 day=2 morning=True flags=0 clock=420
+MUC action=8 active=8 hand=True tool=False blink=0.0 sun=57.10787 FOV=46.0
+MUC committed=8 day=2 morning=True flags=256 clock=425
+MUC action=7 active=7 hand=True tool=False blink=0.0 sun=57.90044 FOV=53.0
+MUC committed=7 day=2 morning=True flags=384 clock=440
+MUC action=4 active=4 hand=True tool=False blink=0.0 sun=61.18518 FOV=54.0
+MUC committed=4 day=2 morning=False flags=384 clock=1080
+MUC action=0 active=0 hand=True tool=False blink=68.0 sun=47 FOV=49.0
+MUC committed=0 day=2 morning=False flags=384 clock=1088
+MUC action=1 active=1 hand=True tool=True blink=0.0 sun=45.95195 FOV=54.0
+MUC committed=1 day=2 morning=False flags=384 clock=1093
+MUC action=2 active=2 hand=True tool=True blink=0.0 sun=44.34144 FOV=54.0
+MUC moved aside (-1.01, 0.00, -0.22)
+MUC committed=2 day=2 morning=False flags=384 clock=1097
+MUC eat (-1.45, 0.00, -0.71) head=(-1.70, 0.20, -0.71)
+MUC drink (-1.45, 0.00, -1.01) head=(-1.70, 0.20, -1.01)
+MUC action=3 active=3 hand=True tool=True blink=0.0 sun=42.60276 FOV=54.0
+MUC committed=3 day=2 morning=False flags=384 clock=1103
+MUC action=9 active=9 hand=True tool=False blink=0.0 sun=39.36034 FOV=53.0
+MUC committed=9 day=2 morning=False flags=896 clock=1138
+MUC action=4 active=4 hand=True tool=False blink=0.0 sun=13.59996 FOV=54.0
+MUC committed=4 day=2 morning=False flags=912 clock=1288
+MUC committed=5 day=3 morning=True flags=0 clock=420
+MUC roam distance=1.88 awake=True sleeping=False
+MUC lift 5
+MUC lift 4
+MUC lift 3
+MUC lift 2
+MUC lift 1
+MUC daily stamps=1 errands=0
+MUC lift 1
+MUC lift 2
+MUC lift 3
+MUC lift 4
+MUC lift 5
+MUC purchases 26+27 duplicates=False VND=24000 salmon=1 cushion=True
+MUC routine True

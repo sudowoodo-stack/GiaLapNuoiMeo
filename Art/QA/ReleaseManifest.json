@@ -1,0 +1,12 @@
+{
+  "generatedUtc": "2026-12-28T02:44:13.5553403Z",
+  "archive": "D:\\Project Game Unity\\GiaLapNuoiMeo\\Builds\\Muc-ReleaseCandidate-Win64.zip",
+  "bytes": 384521257,
+  "sha256": "FAB27DAF3F7755B7FE31665BA20B27A5AA9401B2B19EB30C1E82BB3F3693C4D4",
+  "entries": 199,
+  "excluded": [
+    "Muc_BurstDebugInformation_DoNotShip",
+    "Muc_BackUpThisFolder_ButDontShipItWithYourGame"
+  ],
+  "source": "Build/Muc.exe"
+}

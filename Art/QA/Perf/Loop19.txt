@@ -1,0 +1,1 @@
+MUC perf mode=Balanced fps=89.50 p95_ms=11.44 alloc=729318561 delta=2293760 renderers=142 probe=128

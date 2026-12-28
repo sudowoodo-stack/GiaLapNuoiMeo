@@ -1,0 +1,40 @@
+Trích đầu ra PowerShell của Coop.ps1 vòng 9, tiến trình trả mã 0.
+Các tệp Player.log chi tiết của co-op đã được thay trong lượt thử vòng 10.
+
+PAIR listening 16220
+PAIR An connected
+PAIR An pose
+PAIR An recall
+PAIR An care 17
+PAIR An finished 17
+PAIR An care 18
+PAIR An finished 18
+PAIR An shared care
+PAIR An food
+PAIR rejected 2
+PAIR An shared meal
+PAIR An water
+PAIR An lamp
+PAIR An street
+PAIR An orange 68000
+PAIR An home
+PAIR An disconnect during action
+PAIR An peer left
+PAIR passed An
+PAIR Linh connected
+PAIR Linh pose
+PAIR Linh recall
+PAIR Linh care 17
+PAIR Linh finished 17
+PAIR Linh care 18
+PAIR Linh finished 18
+PAIR Linh shared care
+PAIR Linh food
+PAIR Linh shared meal
+PAIR Linh water
+PAIR Linh lamp
+PAIR Linh street
+PAIR Linh orange 68000
+PAIR Linh home
+PAIR Linh disconnect during action
+PAIR passed Linh

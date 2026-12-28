@@ -1,0 +1,1 @@
+MUC perf fps=59.97 p95_ms=47.19 alloc=480056097 delta=39456 renderers=142 probe=128
